@@ -13,8 +13,14 @@ https://docs.djangoproject.com/en/5.1/ref/settings/
 from pathlib import Path
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent.parent.parent  # This is src/
 
+# Project root (where manage.py lives) - useful for .env, logs, etc.
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent.parent
+
+# Static files (if you have project-package static)
+#STATIC_URL = "static/"
+#STATICFILES_DIRS = [BASE_DIR / "cd_manager" / "static"]
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/5.1/howto/deployment/checklist/
